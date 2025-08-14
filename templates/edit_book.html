@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Update Book Quantity</h2>
+<form method="POST">
+    <p><strong>{{ book.title }}</strong> by {{ book.author }}</p>
+    <label for="quantity">Quantity</label>
+    <input name="quantity" type="number" class="form-control mb-2" value="{{ book.quantity }}" required>
+    <button type="submit" class="btn btn-success">Update</button>
+    <a href="{{ url_for('index') }}" class="btn btn-secondary">Back</a>
+</form>
+{% endblock %}

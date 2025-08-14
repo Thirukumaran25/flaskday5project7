@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Add Book</h2>
+<form method="POST">
+    <input name="title" class="form-control mb-2" placeholder="Title" required>
+    <input name="author" class="form-control mb-2" placeholder="Author" required>
+    <input name="quantity" type="number" class="form-control mb-2" placeholder="Quantity" required>
+    <input name="published_year" type="number" class="form-control mb-2" placeholder="Published Year" required>
+    <button type="submit" class="btn btn-success">Add</button>
+    <a href="{{ url_for('index') }}" class="btn btn-secondary">Cancel</a>
+</form>
+{% endblock %}
